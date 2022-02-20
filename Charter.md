@@ -11,7 +11,7 @@ Must have a GUI and the underlying system must have a minimum of 3 separate inst
 ## Team Roles
 1.) Grant - Team Leader, in charge of testing <br />
 2.) Ben - In charge of Git and design <br />
-3.) Savannah - In charge of deployment, UI, and requirements <br />
+3.) Savannah - In charge of deployment, UI, requirements, taking notes during meetings <br />
 4.) Zack - In charge of development and build <br />
 
 ### How to hold team members accountable:
