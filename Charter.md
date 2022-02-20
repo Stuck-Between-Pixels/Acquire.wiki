@@ -9,16 +9,16 @@ Must be able to be saved to a file and loaded from a file at runtime.
 Must have a GUI and the underlying system must have a minimum of 3 separate instances of design patterns as discussed in class.
 
 ## Team Roles
-1.) Grant - Team Leader, in charge of testing
-2.) Ben - In charge of Git and design
-3.) Savannah - In charge of deployment, UI, and requirements
-4.) Zack - In charge of development and build
+1.) Grant - Team Leader, in charge of testing <br />
+2.) Ben - In charge of Git and design <br />
+3.) Savannah - In charge of deployment, UI, and requirements <br />
+4.) Zack - In charge of development and build <br />
 
 ### How to hold team members accountable:
 - Persistent, ongoing feedback
 - Be honest (if someone is slacking)
 - Clear expectations, set specific end results and time frames
-- Monitor each others work/help motivate each other
+- Monitor each other's work/help motivate each other
 - Send daily reminders in discord
 - Use Google Keep to keep track of requirements and what we are doing this week
 
