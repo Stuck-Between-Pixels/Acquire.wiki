@@ -1,6 +1,3 @@
-# MVP Refinement
-
-## MVP Requirements
 <ol>
   <li>The game must be able to allow two people to play. </li>
   <li>The game must allow the player to save the game to a file and then load it from the file at runtime so they can continue playing.  </li>
