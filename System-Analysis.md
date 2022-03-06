@@ -1,5 +1,5 @@
 <p align="center">
-<img width="425" height="440" src="Images/img.png" alt="Use case diagram">
+<img width="425" height="440" src="Images/UseCases.png" alt="Use case diagram">
 </p>
 
 ## <p align="center"> Use Case 1: Discard tile </p>
