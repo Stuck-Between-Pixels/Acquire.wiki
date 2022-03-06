@@ -11,12 +11,12 @@
         <li> During a player's turn they can do three things in order: (1) Play a tile onto the gameboard by putting it on its matching space. In this case they can click on the tile for it to be placed. (2) Buy stocks of any active corporations. However, there is a limit of three per turn. (3) Draw a new tile from the tile sack. </li>
       </ol>
         <li> <b> Correctly handle the tiles: </b> If a player places a tile next to an unincorporated tile already on the gameboard (vertically or horizontally), a corporation is founded. The game should ask the player which corporation they would like to place on the tiles and then give the player a free founder’s bonus stock (of the corporation type). If there aren’t any let then no founders bonus stock is given out. </li>
-        <li> <b> Correctly handle money: </b> When a player chooses to buy a corporation stock (up to 3) the money should be automatically taken out of their money. </li>
+        <li> <b> Game end animation: </b> Solitaire-like bouncing stocks on game end. </li>
         <li> <b>Correctly handle merges:</b> If a corporation has 11 or more tiles it is considered “safe” and cannot be absorbed by another corporation for the rest of the game. A tile that would merge two safe corporations is unplayable and can be discarded and replaced later in the turn.
           <ul>
             <li> A safe corporation can absorb a small corporation, but two safe corporations cannot merge.</li>
           </ul>
-        <li> <b> Correctly handle stocks and banking: </b> The game will keep track of how many stocks there are and only allow the player to buy three per turn. In addition, it will let the player know if there are no more stocks to buy. As mentioned before, when a purchase or sell of stocks occur the game will automatically add or remove the money from the player's cash. </li>
+        <li> <b> Correctly handle stocks and banking: </b> The game will keep track of how many stocks there are and only allow the player to buy three per turn. In addition, it will let the player know if there are no more stocks to buy. When a purchase or sale of stocks occurs the game will automatically add or remove the money from the player's cash. </li>
         </li>
         </ul>
         <li> <b> The game must have a GUI: </b> It will have a very simple interface that uses static buttons for the money, stocks, and tiles. It will have a simple board that resembles the game board. It will also show the corporations that are on the tiles. All board game items will look similar to the original design.
