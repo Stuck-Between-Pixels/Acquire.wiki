@@ -109,11 +109,11 @@
 | Player Shares     | At least 1 |
 | Shares to be sold | At most 1  |
 
-GIVEN: Some amount of shares in any corporation
-WHEN: The player attempts to sell a number of shares of a specific corporation
-AND: The player has that amount of shares in the company
-THEN: The shares are given back to the system (market)
-AND: The player's balance is increased to the correct amount
+GIVEN: Some amount of shares in any corporation  
+WHEN: The player attempts to sell a number of shares of a specific corporation  
+AND: The player has that amount of shares in the company  
+THEN: The shares are given back to the system (market)  
+AND: The player's balance is increased to the correct amount  
 
 ### Test 2
 
@@ -122,12 +122,12 @@ AND: The player's balance is increased to the correct amount
 | Player Shares     | At least 1  |
 | Shares to be sold | More than 1 |
 
-GIVEN: Some amount of shares in any corporation
-WHEN: The player attempts to sell a number of shares of a specific corporation
-AND: The player does not have that amount of shares
-THEN: The system displays an error
-AND: The player keeps their same amount of shares
-AND: The player's balance remains the same
+GIVEN: Some amount of shares in any corporation  
+WHEN: The player attempts to sell a number of shares of a specific corporation  
+AND: The player does not have that amount of shares  
+THEN: The system displays an error  
+AND: The player keeps their same amount of shares  
+AND: The player's balance remains the same  
 
 ## Use Case 9: Buy Stock
 
@@ -140,12 +140,12 @@ AND: The player's balance remains the same
 | Shares Available | Yes   |
 | Enough Money     | Yes   |
 
-GIVEN: A starting balance of 6000 dollars
-WHEN: A player attempts to purchase 1-3 shares of stock
-AND: Those shares are available to be purchased
-AND: The user has enough money to purchase those shares
-THEN: The player is given their shares 
-AND: The player's balance is updated to the correct amount
+GIVEN: A starting balance of 6000 dollars  
+WHEN: A player attempts to purchase 1-3 shares of stock  
+AND: Those shares are available to be purchased  
+AND: The user has enough money to purchase those shares  
+THEN: The player is given their shares  
+AND: The player's balance is updated to the correct amount  
 
 ### Test 2
 
@@ -156,12 +156,12 @@ AND: The player's balance is updated to the correct amount
 | Shares Available | No    |
 | Enough Money     | Yes   |
 
-GIVEN: A starting balance of 6000 dollars
-WHEN: A player attempts to purchase 1-3 shares of stock
-AND: Those shares are not available to be purchased
-THEN: The system displays an error
-AND: No stocks are issued
-AND: The player's balance remains the same
+GIVEN: A starting balance of 6000 dollars  
+WHEN: A player attempts to purchase 1-3 shares of stock  
+AND: Those shares are not available to be purchased  
+THEN: The system displays an error  
+AND: No stocks are issued  
+AND: The player's balance remains the same  
 
 ### Test 3
 
@@ -172,12 +172,12 @@ AND: The player's balance remains the same
 | Shares Available | Yes   |
 | Enough Money     | No    |
 
-GIVEN: A starting balance of 6000 dollars
-WHEN: A player attempts to purchase 1-3 shares of stock
-AND: The player does not have enough money to purchase those shares
-THEN: The system displays an error
-AND: No stocks are issued
-AND: The player's balance remains the same
+GIVEN: A starting balance of 6000 dollars  
+WHEN: A player attempts to purchase 1-3 shares of stock  
+AND: The player does not have enough money to purchase those shares  
+THEN: The system displays an error  
+AND: No stocks are issued  
+AND: The player's balance remains the same  
 
 ### Test 4
 
@@ -186,11 +186,11 @@ AND: The player's balance remains the same
 | Player Balance   | $6000 |
 | Shares Purchased | 4..*  |
 
-GIVEN: A starting balance of 6000 dollars
-WHEN: A player attempts to purchase 4 or more shares of stock
-THEN: The system displays an error
-AND: No stocks are issued
-AND: The player's balance remains the same
+GIVEN: A starting balance of 6000 dollars  
+WHEN: A player attempts to purchase 4 or more shares of stock  
+THEN: The system displays an error  
+AND: No stocks are issued  
+AND: The player's balance remains the same  
 
 ## Use Case 10: Trade Stock
 
@@ -199,10 +199,10 @@ AND: The player's balance remains the same
 | Player Shares     | At least 1  |
 | Shares to be sold | More than 1 |
 
-GIVEN: 2 or more shares of a defunct corporation
-WHEN: The player attempts to trade in those shares
-THEN: The player receives one share in the surviving corporation for every two shares of the defunct corporation
-AND: The player has the 2 defunct shares removed from their hand
+GIVEN: 2 or more shares of a defunct corporation  
+WHEN: The player attempts to trade in those shares  
+THEN: The player receives one share in the surviving corporation for every two shares of the defunct corporation  
+AND: The player has the 2 defunct shares removed from their hand  
 
 
 ## Use Case 11: Place Tile
