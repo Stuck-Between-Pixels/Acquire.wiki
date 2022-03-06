@@ -1,0 +1,12 @@
+# Business Rules
+- Players must play a tile at the beginning of their turn and must draw a tile at the end of their turn 
+- Players can only buy up to 3 stocks in one turn
+- Players can only have 6 tiles at most in hand
+- Players can only purchase stocks from currently active corporations
+- Players can trade, sell, or hold during a merger of a defunct corporation
+- If a player places a tile that forms a new corporation, that player is given one share in the new corporation as a founder's bonus
+- If 2 or more same size corporations are being merged, player decides which corporation survives
+- If player doesn't sell or trade all of their stock during a merger, they hold the rest
+- Corporations that are made of 11 or more tiles are deemed to be safe and can no longer be absorbed by other companies
+- Tiles that would merge two safe corporations cannot be placed and can be discarded 
+- Players can declare the end of game if any corporation has 41 or more tiles or if all existing corporations are safe
