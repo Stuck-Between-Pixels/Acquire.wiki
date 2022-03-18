@@ -1,29 +1,29 @@
 # Sequence Diagrams
 
-![](Images/Discard tile.png)
+![](Images/Discardtile.png)
 
-![](Images/Set stock visibility.png)
+![](Images/Setstockvisibility.png)
 
-![](Images/Hold stock.png)
+![](Images/Holdstock.png)
 
-![](Images/Declare game end.png)
+![](Images/Declaregameend.png)
 
-![](Images/Decide merger outcome.png)
+![](Images/Decidemergeroutcome.png)
 
-![](Images/Load game.png)
+![](Images/Loadgame.png)
 
-![](Images/Save game.png)
+![](Images/Savegame.png)
 
-![](Images/Sell stock.png)
+![](Images/Sellstock.png)
 
 ![](Images/BuyStock.png)
 
-![](Images/Trade stock.png)
+![](Images/Tradestock.png)
 
-![](Images/Place tile.png)
+![](Images/Placetile.png)
 
-![](Images/Draw tile.png)
+![](Images/Drawtile.png)
 
-![](Images/Start game.png)
+![](Images/Startgame.png)
 
-![](Images/Found corporation.png)
+![](Images/Foundcorporation.png)
