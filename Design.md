@@ -134,3 +134,18 @@ Dialogs don’t contain information which is irrelevant or rarely needed. Only n
 ## Found Corporation
 
 ![](Images/Foundcorporation.png)
+
+# Implementation Class Diagram
+
+![](images/ClassDiagram.png)
+
+# Design Patterns
+
+- **Model View Controller** will be implemented with the UI as the view, Acquire as the controller, and Board as the model.
+- **Memento** will be used to implement auto saving. Implemented with a memento class, Acquire as the caretaker, and board as the originator.
+- **Object Pool** will implement the stocks since they are going to be used and reused. It is implemented through the tile pile.
+- **Facade** is the UI. It acts as the main controller for everything in the app, providing an easy to use interface for the user and for the controller.
+- **Iterator** will be used for TilePile and will return a random still available tile to the calling method. Implemented through TilePileIterator.
+- **Observer:** The subject will be the board and the observers will be the players. Every time the board gets new values, the players will have their values updated as well.
+- **Abstract Factory** will be used to define the factories for the player list, the tile pile, and the stock of each corporation.
+
