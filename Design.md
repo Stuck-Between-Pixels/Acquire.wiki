@@ -44,31 +44,58 @@ Confirming the selling of stock after the player has chosen their stock to sell.
 
 ![](Images/UI_Design/10-Save_Game_Popup.png)
 
+<br/><br/>
 
 # Sequence Diagrams
 
+## Discard Tile
+
 ![](Images/Discardtile.png)
+
+## Hold Stock
 
 ![](Images/Holdstock.png)
 
+## Declare Game End
+
 ![](Images/Declaregameend.png)
+
+## Decide Merger Outcome
 
 ![](Images/Decidemergeroutcome.png)
 
+## Load Game
+
 ![](Images/Loadgame.png)
+
+## Save Game
 
 ![](Images/Savegame.png)
 
+## Sell Stock
+
 ![](Images/Sellstock.png)
+
+## Buy Stock
 
 ![](Images/BuyStock.png)
 
+## Trade Stock
+
 ![](Images/Tradestock.png)
+
+## Place Tile
 
 ![](Images/PlaceTile.png)
 
+## Draw Tile
+
 ![](Images/DrawTile.png)
 
+## Start Game
+
 ![](Images/Startgame.png)
+
+## Found Corporation
 
 ![](Images/Foundcorporation.png)
