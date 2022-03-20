@@ -2,7 +2,7 @@
 
 ## Start Screen 
 
-![](Images/UI_Design/1-Start_Screen_COPY.png "Start Screen")
+![](Images/UI_Design/1-Start_Screen_copy.png "Start Screen")
 
 ## Beginning of Game
 
@@ -137,7 +137,7 @@ Dialogs don’t contain information which is irrelevant or rarely needed. Only n
 
 # Implementation Class Diagram
 
-![](images/ClassDiagram.png)
+![](Images/ClassDiagram.png)
 
 # Design Patterns
 
