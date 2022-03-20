@@ -2,8 +2,6 @@
 
 ![](Images/Discardtile.png)
 
-![](Images/Setstockvisibility.png)
-
 ![](Images/Holdstock.png)
 
 ![](Images/Declaregameend.png)
