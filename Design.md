@@ -57,6 +57,28 @@ Second popup to choose what they would like to do after the merger. (Pops up for
 
 ![](Images/UI_Design/13-Save_Game_Popup.png)
 
+<br/>
+
+# UI Design Principles Used
+
+## Match the Real World
+Used real items from the game such as the regular tiles, corporation tiles, stock cards, and the board.
+
+## Consistency and Standards
+Common icons are used and are consistent throughout the game.
+
+## Help and Documentation
+Help is provided, all dialogs have a cancel button.
+
+## Recognition, Not Recall
+Buttons to choose options. All information needed is available.
+
+## Error Prevention
+Confirmation on most things to verify that is what the user wants.
+
+## Aesthetic and Minimalist Design
+Dialogs don’t contain information which is irrelevant or rarely needed. Only needed information is shown.
+
 <br/><br/>
 
 # Sequence Diagrams
