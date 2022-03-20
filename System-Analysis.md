@@ -141,7 +141,7 @@
 
 |     | Actions by the player                                                           |     | Response from the system                                                   |
 |-----|---------------------------------------------------------------------------------|-----|----------------------------------------------------------------------------|
-| 1.  | If the player has less than 5 tiles, the player draws a tile from the tile pile |     |                                                                            |
+| 1.  | If the player has less than 6 tiles, the player draws a tile from the tile pile |     |                                                                            |
 |     |                                                                                 | 2.  | If the pile is not empty, the system gives the player a tile from the pile |
 | 3.  | The player takes the tile                                                       |     |                                                                            |
 

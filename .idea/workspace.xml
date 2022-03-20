@@ -1,7 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="fd7b01ff-c783-4aef-bc30-bfad44edc6ef" name="Default Changelist" comment="" />
+    <list default="true" id="fd7b01ff-c783-4aef-bc30-bfad44edc6ef" name="Default Changelist" comment="">
+      <change afterPath="$PROJECT_DIR$/Images/PlaceTile.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Design.md" beforeDir="false" afterPath="$PROJECT_DIR$/Design.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Images/Placetile.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/System-Analysis.md" beforeDir="false" afterPath="$PROJECT_DIR$/System-Analysis.md" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -29,5 +35,16 @@
       <updated>1646451228293</updated>
     </task>
     <servers />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
   </component>
 </project>

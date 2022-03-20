@@ -18,9 +18,9 @@
 
 ![](Images/Tradestock.png)
 
-![](Images/Placetile.png)
+![](Images/PlaceTile.png)
 
-![](Images/Drawtile.png)
+![](Images/DrawTile.png)
 
 ![](Images/Startgame.png)
 
